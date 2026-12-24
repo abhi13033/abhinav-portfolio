@@ -22,7 +22,7 @@ if (MONGODB_URI) mongoose.connect(MONGODB_URI).catch(e => console.error("MongoDB
 const PROFILE = `Abhinav Srivastava: MERN / full stack / frontend / backend developer, actively looking for roles.
 Skills: React.js, Node.js, Express.js, MongoDB, JWT, REST APIs, JavaScript, HTML, CSS, Bootstrap, SQL, Python, Git.
 Projects: Placement Portal System (role-based access, job applications, resume uploads); Full Stack Authentication App (JWT, protected routes).
-Education: BCA, United University, June 2026, CGPA 7.66. Pursuing MCA (Agentic AI), Chandigarh University Online, 2026-2028.
+Education: COMPLETED (already graduated) BCA from United University in June 2026, CGPA 7.66. CURRENTLY PURSUING the MCA (Agentic AI) at Chandigarh University Online, 2026-2028.
 Experience: GSSoC open source contributor (July 2025); CodSoft web development intern (July 2024).
 AI/ML: enthusiast and learner. Contact: ${OWNER_EMAIL}.`;
 
