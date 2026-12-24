@@ -1,30 +1,67 @@
 # Abhinav Srivastava | Developer Portfolio
-Frontend: React + Vite (GitHub Pages). Backend: Node.js, Express, MongoDB, Resend email, Gemini AI (Render).
 
-## 1. Get three keys
-- MongoDB Atlas: create a free cluster, copy the connection string, and allow your server under Network Access.
-- Resend (resend.com): sign up with abhiprsri999@gmail.com and create an API key.
-- Google AI Studio (aistudio.google.com): create a Gemini API key.
+A responsive MERN stack portfolio with interactive 3D visuals and an AI assistant.
 
-## 2. Push to GitHub
-Create a public repository named `abhi13033.github.io`. In its Settings > Pages, set Source to **GitHub Actions**. Then:
+**Live site:** https://abhi13033.github.io/abhinav-portfolio/
 
-    git init
-    git add .
-    git commit -m "Add MERN portfolio"
-    git branch -M main
-    git remote add origin https://github.com/abhi13033/abhi13033.github.io.git
-    git push -u origin main
+## Features
+- **Ask Ryno**, an AI assistant powered by Google Gemini that answers questions about my skills, projects and education, with basic replies if the AI is unavailable
+- Interactive 3D space scene built with Three.js
+- Rocket-themed journey timeline that follows your scroll
+- Terminal-style command box and tilting project cards
+- Enquiry form that saves messages to MongoDB and sends an email alert
+- Downloadable resume and direct contact links
+- Responsive layout with reduced-motion support
 
-Use Git, not drag and drop, so the hidden `.github` folder is included. Never commit `.env`.
+## Tech stack
+| Layer | Tools |
+|---|---|
+| Frontend | React.js, Vite, Three.js, CSS3 |
+| Backend | Node.js, Express.js |
+| Database | MongoDB Atlas, Mongoose |
+| AI | Google Gemini API |
+| Email | Resend |
+| Hosting | GitHub Pages (frontend), Render (backend) |
 
-## 3. Deploy the backend on Render
-New > Web Service > this repository. Root Directory `backend`, Build `npm install`, Start `npm start`. Add the variables from `backend/.env.example`.
-
-## 4. Connect them
-In GitHub: Settings > Secrets and variables > Actions > Variables, add `VITE_BACKEND_URL` with your Render address (no trailing slash). Then re-run the deploy under Actions.
+## Project structure
+```
+frontend/            React application
+  src/               components, data and styles
+  public/            static files
+backend/             Express REST API
+  server.js
+.github/workflows/   GitHub Pages deployment
+```
 
 ## Run locally
-    cd frontend
-    npm install
-    npm run dev
+You need Node.js (LTS).
+
+**Backend**
+```bash
+cd backend
+cp .env.example .env   # add your values
+npm install
+npm start              # http://localhost:5000
+```
+For local use, set `ALLOWED_ORIGIN=http://localhost:5173` in `.env`.
+
+**Frontend** (in a second terminal)
+```bash
+cd frontend
+echo "VITE_BACKEND_URL=http://localhost:5000" > .env
+npm install
+npm run dev            # http://localhost:5173
+```
+
+## Deployment
+- **Frontend:** every push to `main` deploys to GitHub Pages. The repository variable `VITE_BACKEND_URL` holds the backend address.
+- **Backend:** a Render web service with root directory `backend`, build command `npm install` and start command `npm start`. Add the variables listed in `backend/.env.example`.
+
+Never commit `.env` files or keys.
+
+## Contact
+- Email: abhiprsri999@gmail.com
+- LinkedIn: https://linkedin.com/in/abhinav-srivastava0305
+- GitHub: https://github.com/abhi13033
+
+© 2026 Abhinav Srivastava
